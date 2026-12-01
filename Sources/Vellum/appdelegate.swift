@@ -266,7 +266,7 @@ ko-fi.com/fishtanktech
     NSApp.orderFrontStandardAboutPanel(options: [
         .credits: credits,
         NSApplication.AboutPanelOptionKey(rawValue: "ApplicationName"): "Vellum",
-        NSApplication.AboutPanelOptionKey(rawValue: "ApplicationVersion"): "3.0.0 (BASE)"
+        NSApplication.AboutPanelOptionKey(rawValue: "ApplicationVersion"): "3.0.1 (BASE)"
     ])
 }
 
