@@ -11,7 +11,7 @@ let package = Package(
         .executableTarget(
             name: "Vellum",
             dependencies: ["HotKey"],
-            resources: [.copy("Resources/menubar-icon.png")]
+            resources: [.copy("Resources/menubar-icon.svg")]
         )
     ]
 )

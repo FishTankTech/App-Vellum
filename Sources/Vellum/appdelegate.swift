@@ -95,16 +95,15 @@ class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
     func setupStatusItem() {
         statusItem = NSStatusBar.system.statusItem(withLength: NSStatusItem.squareLength)
 
-        let iconURL = Bundle.module.url(forResource: "menubar-icon", withExtension: "png")
-
-        if let iconURL = iconURL,
-           let image = NSImage(contentsOf: iconURL) {
-            image.isTemplate = true
-            image.size = NSSize(width: 18, height: 18)
-            statusItem?.button?.image = image
-        } else {
-            statusItem?.button?.title = "V"
-        }
+    if let url = Bundle.module.url(forResource: "menubar-icon", withExtension: "svg"),
+   let image = NSImage(contentsOf: url) {
+    image.isTemplate = true
+    image.size = NSSize(width: 18, height: 18)
+    image.accessibilityDescription = "Vellum"
+    statusItem?.button?.image = image
+} else {
+    statusItem?.button?.title = "V"
+}
 
         let menu = NSMenu()
 
